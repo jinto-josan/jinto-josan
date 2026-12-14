@@ -3,13 +3,13 @@
 **Full-Stack Software Engineer · Cloud, Data Platforms & Agentic AI**  
 *6+ years building cloud-native applications, distributed systems, data lakehouses, and AI-driven workflows across banking, payments, automotive, IAM, and IoT.*
 
-[**Portfolio ↗**](https://jinto-josan.github.io) · [**Projects (@jmjlabs) ↗**](https://github.com/jmjlabs) · [**LinkedIn ↗**](https://www.linkedin.com/in/jinto-josan) · [**jintojosan@gmail.com**](mailto:jintojosan@gmail.com)
+[**Portfolio ↗**](https://jinto-josan.github.io) · [**Projects (@jmjlabs) ↗**](https://github.com/jmjlabs) · [**LinkedIn ↗**](https://www.linkedin.com/in/jinto-josan)
 
 ---
 
 ### Engineering Focus
 
-- **Full-Stack & Distributed Systems:** End-to-end architecture from **React** and **Angular** micro-frontends (BFF) to reactive **Java (8–25 LTS) / Spring Boot** microservices, hexagonal designs, event-driven **Kafka** pipelines, and low-level network and storage tooling.
+- **Full-Stack & Distributed Systems:** End-to-end architecture from **React** and **Angular** micro-frontends (BFF) to reactive **Java / Spring** microservices, event-driven **Kafka** pipelines, and low-level network and storage tooling.
 - **Cloud & Lakehouse Data Engineering:** Batch and streaming medallion pipelines with **Apache Spark** and **Databricks**, paired with automated multi-cloud infrastructure across **AWS** and **Azure**.
 - **Agentic AI & Developer Automation:** **RAG** interfaces, **Model Context Protocol (MCP)** tool servers, and LLM-driven engineering workflows for automated resilience testing and access governance.
 
@@ -20,8 +20,8 @@
 | Domain | Primary Stack | Core Mechanics |
 | :--- | :--- | :--- |
 | **Web & Interactive Graphics** | **React, Angular, TypeScript (`Bun` / Vite)** | Micro-frontends, BFF APIs, full-stack web services, embedded SQLite, WebRTC, HTML5 Canvas engines |
-| **Backend, Parsers & Storage** | **Java, Spring Boot** | Reactive microservices, Virtual Threads, hexagonal design, recursive-descent ASTs, LSP servers, concurrent caches, log-structured storage |
-| **Cloud & Data Platforms** | **AWS, Azure, Kafka, Spark, Databricks** | Event-driven architectures, medallion lakehouses, PostgreSQL / Cosmos DB, Bicep, Docker, CI/CD |
+| **Backend, Parsers & Storage** | **Java, Spring** | Reactive microservices, Virtual Threads, hexagonal design, recursive-descent ASTs, LSP servers, concurrent caches, log-structured storage |
+| **Cloud & Data Platforms** | **AWS, Azure, Kafka, Spark, Databricks** | Event-driven architectures, medallion lakehouses, PostgreSQL / Cosmos DB, terraform, Bicep, Docker, CI/CD |
 | **Networking & Protocols** | **Go** | TCP/UDP protocol servers, L7 proxies, DNS/NTP binary framing, Linux namespaces |
 | **CLI & Systems Utilities** | **Rust** | Zero-copy stream processing, POSIX pipelines, archive formats, parallel crypto |
 | **AI Tooling & Agents** | **Python (`uv`), Claude, Gemini, Ollama, langchain** | Model Context Protocol (MCP) servers, RAG pipelines, agentic loops, local vector retrieval |
@@ -36,7 +36,6 @@ All personal and open-source projects live under [**github.com/jmjlabs**](https:
 - **`ast-*` & `db-*` / `infra-*`** — Language parsers, interpreters, key-value storage engines, and container primitives
 - **`net-*`** — Concurrent network brokers, load balancers, resolvers, and RFC protocol implementations
 - **`cli-*` & `sec-*`** — Single-pass Unix stream utilities, binary tools, vaults, and security scanners
-- **General & Personal Projects** — Standalone full-stack products, cloud templates, and open-source libraries
 
 ---
 
